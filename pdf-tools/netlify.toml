@@ -1,0 +1,280 @@
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://tessdata.projectnaptha.com; worker-src blob:; frame-ancestors 'none';"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/manifest.json"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+
+[[redirects]]
+  from = "http://fusionpdf.pro/*"
+  to = "https://fusionpdf.pro/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.fusionpdf.pro/*"
+  to = "https://fusionpdf.pro/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.fusionpdf.pro/*"
+  to = "https://fusionpdf.pro/:splat"
+  status = 301
+  force = true
+
+# Canonical: redirect clean URLs to .html version (prevents duplicate content)
+[[redirects]]
+  from = "/merge"
+  to = "/merge.html"
+  status = 301
+
+[[redirects]]
+  from = "/split"
+  to = "/split.html"
+  status = 301
+
+[[redirects]]
+  from = "/compress"
+  to = "/compress.html"
+  status = 301
+
+[[redirects]]
+  from = "/rotate"
+  to = "/rotate.html"
+  status = 301
+
+[[redirects]]
+  from = "/watermark"
+  to = "/watermark.html"
+  status = 301
+
+[[redirects]]
+  from = "/sign"
+  to = "/sign.html"
+  status = 301
+
+[[redirects]]
+  from = "/protect"
+  to = "/protect.html"
+  status = 301
+
+[[redirects]]
+  from = "/unlock"
+  to = "/unlock.html"
+  status = 301
+
+[[redirects]]
+  from = "/crop"
+  to = "/crop.html"
+  status = 301
+
+[[redirects]]
+  from = "/resize"
+  to = "/resize.html"
+  status = 301
+
+[[redirects]]
+  from = "/reorder"
+  to = "/reorder.html"
+  status = 301
+
+[[redirects]]
+  from = "/reverse"
+  to = "/reverse.html"
+  status = 301
+
+[[redirects]]
+  from = "/interleave"
+  to = "/interleave.html"
+  status = 301
+
+[[redirects]]
+  from = "/repair"
+  to = "/repair.html"
+  status = 301
+
+[[redirects]]
+  from = "/grayscale"
+  to = "/grayscale.html"
+  status = 301
+
+[[redirects]]
+  from = "/faq"
+  to = "/faq.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 301
+
+
+[[redirects]]
+  from = "/word-to-pdf"
+  to = "/word-to-pdf.html"
+  status = 301
+
+[[redirects]]
+  from = "/excel-to-pdf"
+  to = "/excel-to-pdf.html"
+  status = 301
+
+[[redirects]]
+  from = "/img-to-pdf"
+  to = "/img-to-pdf.html"
+  status = 301
+
+[[redirects]]
+  from = "/pdf-to-img"
+  to = "/pdf-to-img.html"
+  status = 301
+
+[[redirects]]
+  from = "/html-to-pdf"
+  to = "/html-to-pdf.html"
+  status = 301
+
+[[redirects]]
+  from = "/extract-text"
+  to = "/extract-text.html"
+  status = 301
+
+[[redirects]]
+  from = "/remove-metadata"
+  to = "/remove-metadata.html"
+  status = 301
+
+[[redirects]]
+  from = "/delete-pages"
+  to = "/delete-pages.html"
+  status = 301
+
+[[redirects]]
+  from = "/scan-to-pdf"
+  to = "/scan-to-pdf.html"
+  status = 301
+
+[[redirects]]
+  from = "/header-footer"
+  to = "/header-footer.html"
+  status = 301
+
+[[redirects]]
+  from = "/page-numbers"
+  to = "/page-numbers.html"
+  status = 301
+
+[[redirects]]
+  from = "/duplicate-pages"
+  to = "/duplicate-pages.html"
+  status = 301
+
+[[redirects]]
+  from = "/pdfa"
+  to = "/pdfa.html"
+  status = 301
+
+[[redirects]]
+  from = "/a-propos"
+  to = "/a-propos.html"
+  status = 301
+
+[[redirects]]
+  from = "/mentions-legales"
+  to = "/mentions-legales.html"
+  status = 301
+
+[[redirects]]
+  from = "/politique-confidentialite"
+  to = "/politique-confidentialite.html"
+  status = 301
+
+[[redirects]]
+  from = "/cgu"
+  to = "/cgu.html"
+  status = 301
+
+[[redirects]]
+  from = "/flatten-forms"
+  to = "/flatten-forms.html"
+  status = 301
+
+[[redirects]]
+  from = "/insert-blank"
+  to = "/insert-blank.html"
+  status = 301
+
+[[redirects]]
+  from = "/booklet"
+  to = "/booklet.html"
+  status = 301
+
+[[redirects]]
+  from = "/n-up"
+  to = "/n-up.html"
+  status = 301
+
+[[redirects]]
+  from = "/redact"
+  to = "/redact.html"
+  status = 301
+
+[[redirects]]
+  from = "/ocr"
+  to = "/ocr.html"
+  status = 301
+
+[[redirects]]
+  from = "/thumbnails"
+  to = "/thumbnails.html"
+  status = 301
+
+[[redirects]]
+  from = "/crop-margins"
+  to = "/crop-margins.html"
+  status = 301
+
+[[redirects]]
+  from = "/remove-annotations"
+  to = "/remove-annotations.html"
+  status = 301

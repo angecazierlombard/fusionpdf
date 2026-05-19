@@ -1,0 +1,440 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-title-key="page_title_reorder">
+<head>
+<meta charset="UTF-8">
+<script>!function(){var l=localStorage.getItem('lang')||'fr';document.documentElement.setAttribute('lang',l)}()</script>
+
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Reorder PDF Pages Free — Drag & Drop Online | FusionPDF</title>
+<meta name="description" content="Reorder PDF pages with drag and drop. Preview thumbnails, rearrange pages, then download. Free, no sign-up, 100% browser-based.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fusionpdf.pro/reorder.html">
+  <link rel="alternate" hreflang="en" href="https://fusionpdf.pro/reorder.html">
+  <link rel="alternate" hreflang="x-default" href="https://fusionpdf.pro/reorder.html">
+  <link rel="alternate" hreflang="fr" href="https://fusionpdf.pro/reorder.html">
+  <link rel="alternate" hreflang="de" href="https://fusionpdf.pro/reorder.html">
+  <link rel="alternate" hreflang="es" href="https://fusionpdf.pro/reorder.html">
+  <link rel="alternate" hreflang="pt" href="https://fusionpdf.pro/reorder.html">
+  <link rel="alternate" hreflang="it" href="https://fusionpdf.pro/reorder.html">
+<meta property="og:title" content="Reorder PDF Pages Free — Drag & Drop Online">
+<meta property="og:description" content="Reorder PDF pages with drag and drop. Preview thumbnails, rearrange pages, then download. Free, no sign-up, 100% browser-based.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fusionpdf.pro/reorder.html">
+<meta property="og:image" content="https://fusionpdf.pro/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:site_name" content="FusionPDF">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reorder PDF Pages Free — Drag & Drop Online">
+<meta name="twitter:description" content="Reorder PDF pages with drag and drop. Preview thumbnails, rearrange pages, then download. Free, no sign-up, 100% browser-based.">
+<meta name="twitter:image" content="https://fusionpdf.pro/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .thumb-item.deleted { opacity:.2; }
+  .thumb-item.deleted .btn-del-page { background:#94A3B8; display:flex !important; }
+  .thumb-item.drag-over-thumb { outline:2.5px dashed #4F46E5; }
+  #loading { text-align:center; padding:24px; color:#64748B; display:none; }
+</style>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "FusionPDF — Reorder PDF Pages",
+    "url": "https://fusionpdf.pro/reorder.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any — web browser required",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Reorder PDF Pages online. Free, no sign-up required. reorder pages in a PDF by drag and drop"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to reorder pages in a PDF by drag and drop",
+    "description": "Free online tool to reorder pages in a PDF by drag and drop — no sign-up required.",
+    "totalTime": "PT1M",
+    "tool": {
+      "@type": "HowToTool",
+      "name": "FusionPDF — Reorder PDF Pages",
+      "url": "https://fusionpdf.pro/reorder.html"
+    },
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Upload your PDF",
+        "text": "Drop your PDF or browse. Page thumbnails load automatically."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Drag pages to reorder",
+        "text": "Drag the thumbnails to rearrange pages in any order. Click the X on a thumbnail to delete a page."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Download the reordered PDF",
+        "text": "Click 'Save New Order'. pdf-lib assembles the pages in the new order and the file downloads."
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I reorder PDF pages for free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — completely free. No account, no limits."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I also delete pages while reordering?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — click the X button on any thumbnail to remove that page from the output."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many pages can I reorder?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No limit. Thumbnails are rendered using PDF.js for any page count."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does reordering affect page quality?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No — pages are copied without re-encoding, preserving original quality."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I undo a reorder?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Changes are not finalized until you click 'Save New Order'. You can rearrange thumbnails freely before downloading."
+        }
+      }
+    ]
+  }
+]
+</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fusionpdf.pro/"}, {"@type": "ListItem", "position": 2, "name": "Reorder Pages", "item": "https://fusionpdf.pro/reorder.html"}]}</script>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="34" height="34" rx="9" fill="url(#lgrad)"/>
+          <defs><linearGradient id="lgrad" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse"><stop stop-color="#818CF8"/><stop offset="1" stop-color="#6D28D9"/></linearGradient></defs>
+          <path d="M20 6L12 18h7l-4 10 13-14h-8l4-8z" fill="white" opacity=".95"/>
+        </svg><span>FusionPDF</span></a>
+    <nav class="header-nav">
+      <a href="merge.html" class="hn-link" data-t="nav_merge">Fusionner PDF</a>
+      <a href="split.html" class="hn-link" data-t="nav_split">Diviser PDF</a>
+      <a href="compress.html" class="hn-link" data-t="nav_compress">Compresser PDF</a>
+      <div class="hn-drop">
+        <span class="hn-link hn-drop-btn" data-t="nav_convert">Convertir</span>
+        <div class="hn-drop-menu">
+          <a href="img-to-pdf.html" data-t="nav_img2pdf">Image → PDF</a>
+          <a href="word-to-pdf.html" data-t="nav_word2pdf">Word → PDF</a>
+          <a href="excel-to-pdf.html" data-t="nav_excel2pdf">Excel → PDF</a>
+          <a href="html-to-pdf.html" data-t="nav_html2pdf">HTML → PDF</a>
+          <a href="pdf-to-img.html" data-t="nav_pdf2img">PDF → Image</a>
+        </div>
+      </div>
+      <a href="index.html" class="hn-link hn-all" data-t="nav_all_tools">Tous les outils PDF</a>
+    </nav>
+    <select class="lang-btn" id="langSel" onchange="switchLang(this.value)" aria-label="Changer de langue">
+      <option value="fr">Français</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="de">Deutsch</option>
+      <option value="pt">Português</option>
+      <option value="it">Italiano</option>
+    </select>
+  </div>
+</header>
+
+<div class="tool-page">
+  <a href="index.html" class="back-link" data-t="back">← Tous les outils</a>
+  <div class="tool-header">
+    <div class="tool-icon-svg ic-teal"><i data-lucide="layers"></i></div>
+    <h1 data-t="reorder_title">Reorder PDF Pages Free Online — Drag & Drop to Rearrange</h1>
+    <p data-t="reorder_sub">Glissez les miniatures pour changer l'ordre. Cliquez <strong>✕</strong> pour supprimer une page.</p>
+  </div>
+
+  <div class="tool-steps">
+    <div class="tool-step active"><span class="step-num">1</span><span data-t="step_upload">Choisir</span></div>
+    <div class="step-sep"></div>
+    <div class="tool-step"><span class="step-num">2</span><span data-t="step_process">Traiter</span></div>
+    <div class="step-sep"></div>
+    <div class="tool-step"><span class="step-num">3</span><span data-t="step_download">Télécharger</span></div>
+  </div>
+  <div class="dropzone" id="dropzone" onclick="document.getElementById('fi').click()">
+    <div class="dz-svg"><i data-lucide="layers"></i></div>
+    <p class="dz-label" data-t="drop_pdf">Glissez votre PDF ici</p>
+    <p data-t="drop_or">ou cliquez pour sélectionner</p>
+    <span class="btn-select" data-t="btn_choose">Choisir un fichier</span>
+    <input type="file" id="fi" accept=".pdf,application/pdf" style="display:none">
+  </div>
+
+  <div id="loading">Génération des miniatures…</div>
+  <div class="thumbs-grid" id="thumbsGrid"></div>
+
+  <div class="error-box" id="errorBox" style="display:none;background:#FEF2F2;border:1.5px solid #FECACA;border-radius:10px;padding:12px 16px;margin:12px 0;color:#DC2626;font-size:.9rem;" role="alert"><strong>⚠ </strong><span id="errorMsg"></span></div>
+  <button class="action-btn" id="processBtn" disabled style="margin-top:24px" data-t="reorder_btn">Appliquer et télécharger</button>
+  <div class="progress-bar" id="progressBar"><div class="fill" id="fill" style="width:0%"></div></div>
+  <div class="success-box" id="successBox">
+    <i data-lucide="check-circle" class="success-icon"></i>
+    <p id="successMsg">PDF réorganisé !</p>
+  </div>
+</div>
+
+
+<script src="js/lang.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/preview.js"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>lucide.createIcons();</script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+const {PDFDocument}=PDFLib;
+let file=null, pdfJsDoc=null, pageOrder=[], deleted=new Set(), dragSrc=null;
+
+const dz=document.getElementById('dropzone');
+dz.addEventListener('dragover',e=>{e.preventDefault();dz.classList.add('drag-over');});
+dz.addEventListener('dragleave',e=>{if(!dz.contains(e.relatedTarget))dz.classList.remove('drag-over');});
+dz.addEventListener('drop',e=>{e.preventDefault();dz.classList.remove('drag-over');const f=[...e.dataTransfer.files].find(f=>f.name.toLowerCase().endsWith('.pdf'));if(f)load(f);});
+document.getElementById('fi').addEventListener('change',e=>{if(e.target.files[0])load(e.target.files[0]);});
+
+async function load(f){
+  file=f;
+  deleted.clear();
+  document.getElementById('loading').style.display='block';
+  document.getElementById('thumbsGrid').innerHTML='';
+  document.getElementById('processBtn').disabled=true;
+  document.getElementById('successBox').style.display='none';
+  try{
+    const bytes=await f.arrayBuffer();
+    pdfJsDoc=await pdfjsLib.getDocument({data:bytes}).promise;
+    pageOrder=Array.from({length:pdfJsDoc.numPages},(_,i)=>i);
+    await renderThumbs();
+    document.getElementById('processBtn').disabled=false;
+  }catch(e){alert('Erreur : '+e.message);}
+  finally{document.getElementById('loading').style.display='none';}
+}
+
+async function renderThumbs(){
+  const grid=document.getElementById('thumbsGrid');
+  grid.innerHTML='';
+  for(let i=0;i<pageOrder.length;i++){
+    const origIdx=pageOrder[i];
+    const item=await makeThumb(origIdx, i);
+    grid.appendChild(item);
+  }
+}
+
+async function makeThumb(origIdx, displayIdx){
+  const page=await pdfJsDoc.getPage(origIdx+1);
+  const vp=page.getViewport({scale:.25});
+  const canvas=document.createElement('canvas');
+  canvas.width=vp.width; canvas.height=vp.height;
+  await page.render({canvasContext:canvas.getContext('2d'),viewport:vp}).promise;
+
+  const item=document.createElement('div');
+  item.className='thumb-item'+(deleted.has(origIdx)?' deleted':'');
+  item.draggable=true;
+  item.dataset.di=displayIdx;
+
+  const delBtn=document.createElement('button');
+  delBtn.className='btn-del-page';
+  delBtn.textContent='✕';
+  delBtn.title=deleted.has(origIdx)?'Restaurer':'Supprimer cette page';
+  delBtn.addEventListener('click',e=>{
+    e.stopPropagation();
+    if(deleted.has(origIdx)){deleted.delete(origIdx);item.classList.remove('deleted');delBtn.title='Supprimer cette page';}
+    else{deleted.add(origIdx);item.classList.add('deleted');delBtn.title='Restaurer cette page';}
+  });
+
+  const num=document.createElement('div');
+  num.className='thumb-num';
+  num.textContent='Page '+(origIdx+1);
+
+  item.appendChild(delBtn);
+  item.appendChild(canvas);
+  item.appendChild(num);
+
+  item.addEventListener('dragstart',()=>{dragSrc=displayIdx;setTimeout(()=>item.style.opacity='.3',0);});
+  item.addEventListener('dragover',e=>{e.preventDefault();item.classList.add('drag-over-thumb');});
+  item.addEventListener('dragleave',()=>item.classList.remove('drag-over-thumb'));
+  item.addEventListener('drop',async e=>{
+    e.preventDefault();
+    item.classList.remove('drag-over-thumb');
+    if(dragSrc!==null&&dragSrc!==displayIdx){
+      const moved=pageOrder.splice(dragSrc,1)[0];
+      pageOrder.splice(displayIdx,0,moved);
+      await renderThumbs();
+    }
+  });
+  item.addEventListener('dragend',()=>{item.style.opacity='1';dragSrc=null;});
+  return item;
+}
+
+function showError(msg){
+  const box=document.getElementById('errorBox');
+  if(box){document.getElementById('errorMsg').textContent=msg;box.style.display='block';}
+  else{alert(msg);}
+}
+document.getElementById('processBtn').addEventListener('click',async()=>{
+  if(!file)return;
+  const btn=document.getElementById('processBtn');
+  const fillEl=document.getElementById('fill');
+  btn.disabled=true; btn.textContent='Traitement…';
+  document.getElementById('progressBar').style.display='block'; fillEl.style.width='0%';
+  try{
+    const bytes=await file.arrayBuffer();
+    const src=await PDFDocument.load(bytes,{ignoreEncryption:true});
+    const out=await PDFDocument.create();
+    const finalOrder=pageOrder.filter(i=>!deleted.has(i));
+    if(!finalOrder.length){alert('Aucune page restante !');return;}
+    const copied=await out.copyPages(src,finalOrder);
+    copied.forEach(p=>out.addPage(p));
+    fillEl.style.width='100%';
+    await showPreview(new Blob([await out.save()],{type:'application/pdf'}),'reorganise.pdf');
+    document.getElementById('successMsg').textContent=`PDF avec ${finalOrder.length} page(s) téléchargé !`;
+    document.getElementById('successBox').style.display='block';
+  }catch(e){alert('Erreur : '+e.message);}
+  finally{btn.disabled=false;applyLang();}
+});
+
+function dl(blob,name){const a=Object.assign(document.createElement('a'),{href:URL.createObjectURL(blob),download:name});document.body.appendChild(a);a.click();document.body.removeChild(a);}
+</script>
+
+<section class="tool-seo">
+<div class="tool-seo-inner">
+  <div class="tool-seo-lang lang-en">
+    <div class="tool-seo-block">
+      <h2>Reorder PDF Pages Free Online — Drag and Drop to Rearrange Any Page</h2>
+      <p>FusionPDF's page reordering tool lets you rearrange the pages of any PDF in any order directly in your browser. Drag and drop page thumbnails to reorganize the document, move pages to any position, and download the reordered PDF instantly — with no file upload to any server.</p>
+    </div>
+    <div class="tool-seo-block">
+      <h3>How to Reorder PDF Pages</h3>
+      <p>Drop your PDF into the upload area. A visual grid of page thumbnails appears. Drag any page thumbnail to a new position to rearrange the order. You can also use arrow buttons to move pages one step at a time. Once the order is correct, click Save Order and download your reordered PDF immediately.</p>
+      <h3>When to Reorder PDF Pages</h3>
+      <p>Reordering is useful when you receive a PDF with pages in the wrong sequence, when merging documents results in a disordered page flow, when you want to move an executive summary to the front, when preparing a presentation with slides in a different order, or when reorganizing a scanned document after scanning pages out of sequence.</p>
+      <h3>Why Reorder PDFs with FusionPDF</h3>
+      <p>FusionPDF reorders pages entirely in your browser using PDF-lib — your file is never uploaded to a server. The drag-and-drop interface makes it easy to reorganize even long documents quickly. The tool is free, works on desktop and tablet, and preserves all page content and formatting exactly as-is.</p>
+    </div>
+  </div>
+  <div class="tool-seo-lang lang-fr">
+    <div class="tool-seo-block">
+      <h2>Réorganiser les pages PDF en ligne gratuitement — Glisser-déposer pour réordonner</h2>
+      <p>L'outil de réorganisation de FusionPDF vous permet de reclasser les pages de n'importe quel PDF dans n'importe quel ordre, directement dans votre navigateur. Glissez-déposez les miniatures pour réorganiser le document, déplacez les pages vers n'importe quelle position et téléchargez le PDF réordonné instantanément.</p>
+    </div>
+    <div class="tool-seo-block">
+      <h3>Comment réorganiser les pages PDF</h3>
+      <p>Déposez votre PDF dans la zone de dépôt. Une grille de miniatures apparaît. Glissez n'importe quelle miniature vers une nouvelle position pour changer l'ordre. Vous pouvez aussi utiliser les boutons fléchés pour déplacer les pages pas à pas. Une fois l'ordre correct, cliquez sur Enregistrer et téléchargez votre PDF réorganisé.</p>
+      <h3>Quand réorganiser les pages PDF</h3>
+      <p>La réorganisation est utile lorsque vous recevez un PDF avec des pages dans le mauvais ordre, lorsque la fusion de documents produit un flux de pages désordonné, pour déplacer un résumé exécutif en début de document, préparer une présentation avec des diapositives dans un ordre différent, ou corriger un document scanné hors séquence.</p>
+      <h3>Pourquoi réorganiser avec FusionPDF</h3>
+      <p>FusionPDF réorganise les pages entièrement dans votre navigateur via PDF-lib — votre fichier n'est jamais envoyé sur un serveur. L'interface glisser-déposer facilite la réorganisation même de longs documents rapidement. L'outil est gratuit, fonctionne sur ordinateur et tablette, et préserve tout le contenu et la mise en forme.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<div id="faqSection"></div>
+<section class="related-tools">
+  <div class="related-inner">
+    <h2 data-t="related_title">Related Tools</h2>
+    <div class="related-grid">
+      <a href="split.html" class="rel-tool"><i data-lucide="file-split"></i><span>Split PDF</span></a>
+      <a href="merge.html" class="rel-tool"><i data-lucide="git-merge"></i><span>Merge PDF</span></a>
+      <a href="delete-pages.html" class="rel-tool"><i data-lucide="trash-2"></i><span>Delete Pages</span></a>
+      <a href="duplicate-pages.html" class="rel-tool"><i data-lucide="copy"></i><span>Duplicate Pages</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">
+          <svg class="logo-mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="34" height="34" rx="9" fill="url(#lgrad)"/>
+          <defs><linearGradient id="lgrad" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse"><stop stop-color="#818CF8"/><stop offset="1" stop-color="#6D28D9"/></linearGradient></defs>
+          <path d="M20 6L12 18h7l-4 10 13-14h-8l4-8z" fill="white" opacity=".95"/>
+        </svg>
+          <span>FusionPDF</span>
+        </a>
+        <p data-t="footer_tagline">Des outils PDF puissants, 100% dans votre navigateur. Aucun fichier envoyé sur un serveur.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="footer_tools">Outils</h4>
+        <ul>
+          <li><a href="merge.html" data-t="card_merge_title">Fusionner PDF</a></li>
+          <li><a href="split.html" data-t="card_split_title">Diviser PDF</a></li>
+          <li><a href="compress.html" data-t="card_compress_title">Compresser PDF</a></li>
+          <li><a href="img-to-pdf.html" data-t="card_img2pdf_title">Image en PDF</a></li>
+          <li><a href="word-to-pdf.html" data-t="card_word2pdf_title">Word en PDF</a></li>
+          <li><a href="excel-to-pdf.html" data-t="card_excel2pdf_title">Excel en PDF</a></li>
+          <li><a href="index.html" style="margin-top:4px;font-weight:600;color:#6366F1" data-t="footer_all_tools">Tous les outils →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="footer_company">Informations</h4>
+        <ul>
+          <li><a href="a-propos.html" data-t="footer_about">À propos</a></li>
+          <li><a href="faq.html" data-t="footer_faq">FAQ</a></li>
+          <li><a href="contact.html" data-t="footer_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="footer_legal">Légal</h4>
+        <ul>
+          <li><a href="mentions-legales.html" data-t="footer_legal_link">Mentions légales</a></li>
+          <li><a href="politique-confidentialite.html" data-t="footer_privacy">Politique de confidentialité</a></li>
+          <li><a href="cgu.html" data-t="footer_terms">Conditions d'utilisation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-t="footer_copyright">© 2026 FusionPDF. Gratuit et open source.</p>
+      <div class="footer-badges">
+        <span class="footer-badge" data-t="tag_free">Gratuit</span>
+        <span class="footer-badge" data-t="tag_no_signup">Sans inscription</span>
+        <span class="footer-badge" data-t="tag_local">100% local</span>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

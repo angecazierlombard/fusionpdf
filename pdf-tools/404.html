@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <link rel="preconnect" href="https://unpkg.com">
+
+<script>!function(){var l=localStorage.getItem('lang')||'fr';document.documentElement.setAttribute('lang',l)}()</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Page Not Found — FusionPDF</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://fusionpdf.pro/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.notfound{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60vh;text-align:center;padding:40px 20px}
+.notfound-code{font-size:6rem;font-weight:900;background:linear-gradient(135deg,#818CF8,#6D28D9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1}
+.notfound h1{font-size:1.6rem;color:#1E293B;margin:16px 0 8px}
+.notfound p{color:#64748B;margin-bottom:28px;max-width:420px}
+.notfound-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.notfound-links a{padding:10px 22px;border-radius:10px;font-weight:600;font-size:.9rem;text-decoration:none;transition:all .15s}
+.btn-home{background:#4F46E5;color:#fff}
+.btn-home:hover{background:#4338CA}
+.btn-back{border:2px solid #E2E8F0;color:#475569;background:#fff}
+.btn-back:hover{border-color:#4F46E5;color:#4F46E5}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="34" height="34" rx="9" fill="url(#lgrad)"/>
+        <defs><linearGradient id="lgrad" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse"><stop stop-color="#818CF8"/><stop offset="1" stop-color="#6D28D9"/></linearGradient></defs>
+        <path d="M20 6L12 18h7l-4 10 13-14h-8l4-8z" fill="white" opacity=".95"/>
+      </svg>
+      <span>FusionPDF</span>
+    </a>
+    <nav class="header-nav">
+      <a href="merge.html" class="hn-link" data-t="nav_merge">Fusionner PDF</a>
+      <a href="split.html" class="hn-link" data-t="nav_split">Diviser PDF</a>
+      <a href="compress.html" class="hn-link" data-t="nav_compress">Compresser PDF</a>
+      <div class="hn-drop">
+        <span class="hn-link hn-drop-btn" data-t="nav_convert">Convertir</span>
+        <div class="hn-drop-menu">
+          <a href="img-to-pdf.html" data-t="nav_img2pdf">Image → PDF</a>
+          <a href="word-to-pdf.html" data-t="nav_word2pdf">Word → PDF</a>
+          <a href="excel-to-pdf.html" data-t="nav_excel2pdf">Excel → PDF</a>
+          <a href="html-to-pdf.html" data-t="nav_html2pdf">HTML → PDF</a>
+          <a href="pdf-to-img.html" data-t="nav_pdf2img">PDF → Image</a>
+        </div>
+      </div>
+      <a href="index.html" class="hn-link hn-all" data-t="nav_all_tools">Tous les outils PDF</a>
+    </nav>
+    <select class="lang-btn" id="langSel" onchange="switchLang(this.value)" aria-label="Changer de langue">
+      <option value="fr">Français</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="de">Deutsch</option>
+      <option value="pt">Português</option>
+      <option value="it">Italiano</option>
+    </select>
+  </div>
+</header>
+
+<div class="notfound">
+  <div class="notfound-code">404</div>
+  <h1>Page not found</h1>
+  <p>This page doesn't exist or has been moved. Head back to the homepage to find what you need.</p>
+  <div class="notfound-links">
+    <a href="index.html" class="btn-home">← Back to all tools</a>
+    <a href="merge.html" class="btn-back">Merge PDF</a>
+    <a href="compress.html" class="btn-back">Compress PDF</a>
+    <a href="split.html" class="btn-back">Split PDF</a>
+  </div>
+</div>
+
+<script src="js/lang.js"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>

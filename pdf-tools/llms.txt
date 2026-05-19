@@ -1,0 +1,67 @@
+# FusionPDF
+
+FusionPDF provides 37 free PDF tools that run entirely in the user's web browser.
+No files are uploaded to any server. All processing is local and private.
+No account required. Free forever.
+
+## Tools available
+
+### Convert
+- Word to PDF: Convert .docx documents to PDF
+- Excel to PDF: Convert .xlsx, .xls, .ods, .csv spreadsheets to PDF
+- Image to PDF: Convert JPG, PNG, WebP images to PDF
+- HTML to PDF: Convert HTML content to PDF
+- PDF to Image: Export PDF pages as PNG or JPG (up to 600 DPI)
+- PDF to PDF/A: Convert to ISO-compliant archiving format
+
+### Organize
+- Merge PDF: Combine multiple PDFs into one document
+- Split PDF: Extract pages or split into individual files
+- Reorder Pages: Drag & drop to rearrange PDF pages
+- Delete Pages: Remove unwanted pages from a PDF
+- Duplicate Pages: Copy and repeat specific pages
+- Insert Blank Pages: Add empty pages at any position
+- Reverse Pages: Flip the page order of a PDF
+- Interleave Pages: Merge odd and even page sets
+
+### Edit
+- Rotate PDF: Fix page orientation (90°, 180°, 270°)
+- Crop PDF: Trim page edges to a custom area
+- Crop White Margins: Auto-detect and remove white borders
+- Resize PDF: Change page dimensions (A4, Letter, A3, etc.)
+- Watermark: Add text or image watermark to all pages
+- Header & Footer: Add custom text and page numbers
+- Add Page Numbers: Number pages with custom position and style
+- Redact PDF: Permanently black out sensitive areas
+
+### Security
+- Protect PDF: Encrypt with a password
+- Unlock PDF: Remove password protection
+- Sign PDF: Add a handwritten or drawn signature
+- Flatten Forms: Make PDF form fields permanent and non-editable
+
+### Optimize
+- Compress PDF: Reduce file size via JPEG re-encoding
+- Repair PDF: Fix corrupted or malformed PDF files
+- Grayscale PDF: Convert color PDF to black & white
+- Remove Metadata: Strip hidden author/title/date data
+- Remove Annotations: Delete comments, highlights, and markups
+
+### Extract & Analyze
+- Extract Text: Copy all text content as a .txt file
+- OCR PDF: Extract text from scanned PDFs (Tesseract, supports EN/FR/ES/DE/PT)
+- PDF Thumbnails: Preview all pages as thumbnail images
+- Booklet: Impose pages for double-sided booklet printing
+- N-Up: Place multiple pages per sheet (2-up, 4-up)
+- Scan to PDF: Capture documents with your device camera
+
+## Privacy
+Files never leave the user's device. No account required. Free forever.
+All processing uses open-source libraries (pdf-lib, PDF.js, Tesseract.js) running locally.
+
+## Languages
+Interface available in: French, English, Spanish, German, Portuguese, Italian.
+
+## Contact
+URL: https://fusionpdf.pro/
+Email: richclickcontact@gmail.com

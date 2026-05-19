@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" data-title-key="page_title_sign">
+<head>
+<meta charset="UTF-8">
+<script>!function(){var l=localStorage.getItem('lang')||'fr';document.documentElement.setAttribute('lang',l)}()</script>
+
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Sign PDF Online Free — Add Signature | FusionPDF</title>
+<meta name="description" content="Add your signature to a PDF document. Draw, type or upload your signature. Free, no sign-up, 100% browser-based. Instant download.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fusionpdf.pro/sign.html">
+  <link rel="alternate" hreflang="en" href="https://fusionpdf.pro/sign.html">
+  <link rel="alternate" hreflang="x-default" href="https://fusionpdf.pro/sign.html">
+  <link rel="alternate" hreflang="fr" href="https://fusionpdf.pro/sign.html">
+  <link rel="alternate" hreflang="de" href="https://fusionpdf.pro/sign.html">
+  <link rel="alternate" hreflang="es" href="https://fusionpdf.pro/sign.html">
+  <link rel="alternate" hreflang="pt" href="https://fusionpdf.pro/sign.html">
+  <link rel="alternate" hreflang="it" href="https://fusionpdf.pro/sign.html">
+<meta property="og:title" content="Sign PDF Free Online — Add Your Signature">
+<meta property="og:description" content="Add your signature to a PDF document. Draw, type or upload your signature. Free, no sign-up, 100% browser-based. Instant download.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fusionpdf.pro/sign.html">
+<meta property="og:image" content="https://fusionpdf.pro/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:site_name" content="FusionPDF">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sign PDF Free Online — Add Your Signature">
+<meta name="twitter:description" content="Add your signature to a PDF document. Draw, type or upload your signature. Free, no sign-up, 100% browser-based. Instant download.">
+<meta name="twitter:image" content="https://fusionpdf.pro/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#4F46E5">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.sig-wrap{background:white;border-radius:18px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,.07);margin-top:22px}
+.sig-wrap h3{font-size:1rem;font-weight:700;margin-bottom:14px}
+#sigCanvas{width:100%;height:160px;border:2px solid #CBD5E1;border-radius:12px;cursor:crosshair;touch-action:none;background:#FAFAFA;display:block}
+#sigCanvas.active{border-color:#4F46E5}
+.sig-actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.btn-clear-sig{background:#FEF2F2;border:none;color:#EF4444;padding:8px 18px;border-radius:9px;font-weight:700;font-size:.85rem;cursor:pointer}
+.btn-clear-sig:hover{background:#FEE2E2}
+.sig-color-group{display:flex;gap:8px;align-items:center}
+.color-dot{width:28px;height:28px;border-radius:50%;cursor:pointer;border:3px solid transparent;transition:border-color .15s}
+.color-dot.selected{border-color:#4F46E5}
+.pos-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
+.pos-btn{padding:9px;border:2px solid #E2E8F0;border-radius:9px;background:white;cursor:pointer;font-size:.8rem;font-weight:600;transition:all .15s;text-align:center}
+.pos-btn:hover,.pos-btn.selected{border-color:#4F46E5;background:#EEF2FF;color:#4F46E5}
+.success-actions{display:flex;gap:10px;justify-content:center;margin-top:12px}
+.btn-again{background:white;border:2px solid #4F46E5;color:#4F46E5;padding:8px 20px;border-radius:9px;font-weight:700;font-size:.88rem;cursor:pointer}
+.btn-again:hover{background:#EEF2FF}
+</style>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "FusionPDF — Sign PDF",
+    "url": "https://fusionpdf.pro/sign.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any — web browser required",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Sign PDF online. Free, no sign-up required. add a signature to a PDF document"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to add a signature to a PDF document",
+    "description": "Free online tool to add a signature to a PDF document — no sign-up required.",
+    "totalTime": "PT1M",
+    "tool": {
+      "@type": "HowToTool",
+      "name": "FusionPDF — Sign PDF",
+      "url": "https://fusionpdf.pro/sign.html"
+    },
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "Upload your PDF",
+        "text": "Drop your PDF or browse. It never leaves your device."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Create your signature",
+        "text": "Draw your signature with your mouse or finger, type it, or upload an image of your signature."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Place and download",
+        "text": "Drag the signature to the right position on the page, resize if needed, and click 'Apply & Download'."
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is the electronic signature legally valid?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "FusionPDF creates an image-based signature overlay. Legal validity depends on your jurisdiction and context. For legally binding e-signatures, use certified services like DocuSign or Adobe Sign."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I sign multiple pages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — you can place your signature on any or all pages of the PDF."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I upload an image of my signature?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — switch to 'Upload' mode and select a PNG or JPG image of your signature. Transparent PNGs work best."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the signature change the PDF content?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The signature is added as an image layer on top of existing content. The original text and images are preserved underneath."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my signature stored anywhere?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Your signature drawing or image is only used locally in your browser and is discarded when you close the tab."
+        }
+      }
+    ]
+  }
+]
+</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fusionpdf.pro/"}, {"@type": "ListItem", "position": 2, "name": "Sign PDF", "item": "https://fusionpdf.pro/sign.html"}]}</script>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="34" height="34" rx="9" fill="url(#lgrad)"/>
+          <defs><linearGradient id="lgrad" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse"><stop stop-color="#818CF8"/><stop offset="1" stop-color="#6D28D9"/></linearGradient></defs>
+          <path d="M20 6L12 18h7l-4 10 13-14h-8l4-8z" fill="white" opacity=".95"/>
+        </svg><span>FusionPDF</span></a>
+    <nav class="header-nav">
+      <a href="merge.html" class="hn-link" data-t="nav_merge">Fusionner PDF</a>
+      <a href="split.html" class="hn-link" data-t="nav_split">Diviser PDF</a>
+      <a href="compress.html" class="hn-link" data-t="nav_compress">Compresser PDF</a>
+      <div class="hn-drop">
+        <span class="hn-link hn-drop-btn" data-t="nav_convert">Convertir</span>
+        <div class="hn-drop-menu">
+          <a href="img-to-pdf.html" data-t="nav_img2pdf">Image → PDF</a>
+          <a href="word-to-pdf.html" data-t="nav_word2pdf">Word → PDF</a>
+          <a href="excel-to-pdf.html" data-t="nav_excel2pdf">Excel → PDF</a>
+          <a href="html-to-pdf.html" data-t="nav_html2pdf">HTML → PDF</a>
+          <a href="pdf-to-img.html" data-t="nav_pdf2img">PDF → Image</a>
+        </div>
+      </div>
+      <a href="index.html" class="hn-link hn-all" data-t="nav_all_tools">Tous les outils PDF</a>
+    </nav>
+    <select class="lang-btn" id="langSel" onchange="switchLang(this.value)" aria-label="Changer de langue">
+      <option value="fr">Français</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="de">Deutsch</option>
+      <option value="pt">Português</option>
+      <option value="it">Italiano</option>
+    </select>
+  </div>
+</header>
+
+<div class="tool-page">
+  <a href="index.html" class="back-link" data-t="back">← Tous les outils</a>
+  <div class="tool-header">
+    <div class="tool-icon-svg ic-indigo"><i data-lucide="pen-line"></i></div>
+    <h1 data-t="sign_title">Sign PDF Free Online — Add Your Digital Signature</h1>
+    <p data-t="sign_sub">Draw your signature and place it on your PDF document.</p>
+  </div>
+
+  <div class="tool-steps">
+    <div class="tool-step active"><span class="step-num">1</span><span data-t="step_upload">Choisir</span></div>
+    <div class="step-sep"></div>
+    <div class="tool-step"><span class="step-num">2</span><span data-t="step_process">Traiter</span></div>
+    <div class="step-sep"></div>
+    <div class="tool-step"><span class="step-num">3</span><span data-t="step_download">Télécharger</span></div>
+  </div>
+  <div class="dropzone" id="dropzone" onclick="document.getElementById('fi').click()">
+    <div class="dz-svg"><i data-lucide="pen-line"></i></div>
+    <p class="dz-label" data-t="drop_pdf">Glissez votre PDF ici</p>
+    <p data-t="drop_or">ou cliquez pour sélectionner</p>
+    <span class="btn-select" data-t="btn_choose">Choisir un fichier</span>
+    <input type="file" id="fi" accept=".pdf,application/pdf" style="display:none">
+  </div>
+
+  <div class="file-list" id="fileInfo" style="display:none">
+    <div class="file-item">
+      <span class="file-icon"><i data-lucide="file"></i></span>
+      <span class="file-name" id="fileName"></span>
+      <span class="file-meta" id="fileMeta"></span>
+      <button class="btn-remove" id="btnRemove">✕</button>
+    </div>
+  </div>
+
+  <div id="sigSection" style="display:none">
+    <!-- Signature canvas -->
+    <div class="sig-wrap">
+      <h3 data-t="sign_draw">Dessinez votre signature :</h3>
+      <canvas id="sigCanvas"></canvas>
+      <div class="sig-actions">
+        <button class="btn-clear-sig" id="btnClear" data-t="sign_clear">Effacer</button>
+        <div class="sig-color-group">
+          <div class="color-dot selected" style="background:#1E293B" data-color="#1E293B" title="Noir"></div>
+          <div class="color-dot" style="background:#1D4ED8" data-color="#1D4ED8" title="Bleu"></div>
+          <div class="color-dot" style="background:#DC2626" data-color="#DC2626" title="Rouge"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Options -->
+    <div class="options-panel">
+      <p class="opts-label" data-t="options_title">Options</p>
+      <div class="option-row">
+        <label data-t="sign_pos">Position sur la page</label>
+        <div class="pos-grid">
+          <button class="pos-btn" data-pos="tl">↖ <span data-t="pos_tl">Haut gauche</span></button>
+          <button class="pos-btn" data-pos="tc">↑ <span data-t="pos_tc">Haut centre</span></button>
+          <button class="pos-btn" data-pos="tr">↗ <span data-t="pos_tr">Haut droite</span></button>
+          <button class="pos-btn" data-pos="bl">↙ <span data-t="pos_bl">Bas gauche</span></button>
+          <button class="pos-btn selected" data-pos="bc">↓ <span data-t="pos_bc">Bas centre</span></button>
+          <button class="pos-btn" data-pos="br">↘ <span data-t="pos_br">Bas droite</span></button>
+        </div>
+      </div>
+      <div class="option-row">
+        <label data-t="sign_size">Taille — <span id="sigSizeVal" style="color:#4F46E5;font-weight:700">30</span>%</label>
+        <div class="range-wrap">
+          <input type="range" id="sigSize" min="10" max="80" value="30" oninput="document.getElementById('sigSizeVal').textContent=this.value">
+        </div>
+      </div>
+      <div class="option-row">
+        <label data-t="sign_opacity">Opacité — <span id="sigOpacVal" style="color:#4F46E5;font-weight:700">100</span>%</label>
+        <div class="range-wrap">
+          <input type="range" id="sigOpacity" min="10" max="100" value="100" oninput="document.getElementById('sigOpacVal').textContent=this.value">
+        </div>
+      </div>
+      <div class="option-row">
+        <label data-t="sign_pages">Pages</label>
+        <div class="radio-group">
+          <label class="radio-option"><input type="radio" name="sigPages" value="last" checked> <span data-t="sign_last_page">Dernière page seulement</span></label>
+          <label class="radio-option"><input type="radio" name="sigPages" value="first"> <span data-t="sign_first_page">Première page seulement</span></label>
+          <label class="radio-option"><input type="radio" name="sigPages" value="all"> <span data-t="all_pages">Toutes les pages</span></label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="error-box" id="errorBox" style="display:none;background:#FEF2F2;border:1.5px solid #FECACA;border-radius:10px;padding:12px 16px;margin:12px 0;color:#DC2626;font-size:.9rem;" role="alert"><strong>⚠ </strong><span id="errorMsg"></span></div>
+  <button class="action-btn" id="processBtn" disabled data-t="sign_btn">Appliquer la signature</button>
+  <div class="progress-bar" id="progressBar"><div class="fill" id="fill" style="width:0%"></div></div>
+  <div class="success-box" id="successBox" style="display:none">
+    <i data-lucide="check-circle" class="success-icon"></i>
+    <p data-t="sign_success">PDF signé ! Téléchargement démarré.</p>
+    <div class="success-actions">
+      <button class="btn-again" onclick="location.reload()" data-t="btn_again">Signer un autre fichier</button>
+    </div>
+  </div>
+</div>
+
+
+<script src="js/lang.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/preview.js"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>lucide.createIcons();</script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+const {PDFDocument,rgb} = PDFLib;
+let file=null, sigColor='#1E293B', sigPos='bc', drawing=false, lastX=0, lastY=0, isEmpty=true;
+
+/* ── File loading ── */
+const dz=document.getElementById('dropzone');
+dz.addEventListener('dragover',e=>{e.preventDefault();dz.classList.add('drag-over');});
+dz.addEventListener('dragleave',e=>{if(!dz.contains(e.relatedTarget))dz.classList.remove('drag-over');});
+dz.addEventListener('drop',e=>{e.preventDefault();dz.classList.remove('drag-over');const f=[...e.dataTransfer.files].find(f=>f.name.toLowerCase().endsWith('.pdf'));if(f)loadFile(f);});
+document.getElementById('fi').addEventListener('change',e=>{if(e.target.files[0])loadFile(e.target.files[0]);});
+document.getElementById('btnRemove').addEventListener('click',()=>{file=null;document.getElementById('fileInfo').style.display='none';document.getElementById('sigSection').style.display='none';document.getElementById('processBtn').disabled=true;});
+
+function fmtSize(b){return b<1048576?(b/1024).toFixed(1)+'KB':(b/1048576).toFixed(1)+'MB';}
+
+async function loadFile(f){
+  file=f;
+  const bytes=await f.arrayBuffer();
+  const pdf=await PDFDocument.load(bytes,{ignoreEncryption:true});
+  document.getElementById('fileName').textContent=f.name;
+  document.getElementById('fileMeta').textContent=fmtSize(f.size)+' · '+pdf.getPageCount()+' p.';
+  document.getElementById('fileInfo').style.display='flex';
+  document.getElementById('sigSection').style.display='block';
+  document.getElementById('processBtn').disabled=false;
+  initCanvas();
+}
+
+/* ── Signature canvas ── */
+const canvas=document.getElementById('sigCanvas');
+const ctx=canvas.getContext('2d');
+
+function initCanvas(){
+  canvas.width=canvas.offsetWidth||600;
+  canvas.height=160;
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.lineWidth=2.5; ctx.lineCap='round'; ctx.lineJoin='round';
+  ctx.strokeStyle=sigColor;
+  isEmpty=true;
+}
+
+function pos(e){
+  const r=canvas.getBoundingClientRect();
+  const scaleX=canvas.width/r.width;
+  const scaleY=canvas.height/r.height;
+  const src=e.touches?e.touches[0]:e;
+  return [(src.clientX-r.left)*scaleX,(src.clientY-r.top)*scaleY];
+}
+
+canvas.addEventListener('mousedown',e=>{drawing=true;[lastX,lastY]=pos(e);isEmpty=false;canvas.classList.add('active');});
+canvas.addEventListener('mousemove',e=>{if(!drawing)return;const[x,y]=pos(e);ctx.beginPath();ctx.moveTo(lastX,lastY);ctx.lineTo(x,y);ctx.stroke();[lastX,lastY]=[x,y];});
+canvas.addEventListener('mouseup',()=>{drawing=false;});
+canvas.addEventListener('mouseleave',()=>{drawing=false;});
+canvas.addEventListener('touchstart',e=>{e.preventDefault();drawing=true;[lastX,lastY]=pos(e);isEmpty=false;},{passive:false});
+canvas.addEventListener('touchmove',e=>{e.preventDefault();if(!drawing)return;const[x,y]=pos(e);ctx.beginPath();ctx.moveTo(lastX,lastY);ctx.lineTo(x,y);ctx.stroke();[lastX,lastY]=[x,y];},{passive:false});
+canvas.addEventListener('touchend',()=>{drawing=false;});
+
+document.getElementById('btnClear').addEventListener('click',()=>{ctx.clearRect(0,0,canvas.width,canvas.height);isEmpty=true;canvas.classList.remove('active');});
+
+/* ── Color picker ── */
+document.querySelectorAll('.color-dot').forEach(dot=>{
+  dot.addEventListener('click',()=>{
+    document.querySelectorAll('.color-dot').forEach(d=>d.classList.remove('selected'));
+    dot.classList.add('selected');
+    sigColor=dot.dataset.color;
+    ctx.strokeStyle=sigColor;
+  });
+});
+
+/* ── Position picker ── */
+document.querySelectorAll('.pos-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.pos-btn').forEach(b=>b.classList.remove('selected'));
+    btn.classList.add('selected');
+    sigPos=btn.dataset.pos;
+  });
+});
+
+/* ── Apply ── */
+function showError(msg){
+  const box=document.getElementById('errorBox');
+  if(box){document.getElementById('errorMsg').textContent=msg;box.style.display='block';}
+  else{alert(msg);}
+}
+document.getElementById('processBtn').addEventListener('click',async()=>{
+  if(!file)return;
+  if(isEmpty){alert(getLang()==='fr'?'Dessinez votre signature d\'abord !':'Please draw your signature first!');return;}
+  const btn=document.getElementById('processBtn');
+  const fillEl=document.getElementById('fill');
+  btn.disabled=true;btn.textContent='…';
+  document.getElementById('progressBar').style.display='block';fillEl.style.width='10%';
+  try{
+    // Get signature PNG
+    const sigBlob=await new Promise(r=>canvas.toBlob(r,'image/png'));
+    const sigBytes=await sigBlob.arrayBuffer();
+
+    const bytes=await file.arrayBuffer();
+    const pdf=await PDFDocument.load(bytes,{ignoreEncryption:true});
+    const sigImg=await pdf.embedPng(sigBytes);
+
+    const pagesMode=document.querySelector('input[name="sigPages"]:checked').value;
+    const sizePercent=parseInt(document.getElementById('sigSize').value)/100;
+    const pages=pdf.getPages();
+    const PAD=20;
+
+    const targetIndices = pagesMode==='all'?pages.map((_,i)=>i):pagesMode==='first'?[0]:[pages.length-1];
+    targetIndices.forEach((idx,n)=>{
+      fillEl.style.width=Math.round(((n+1)/targetIndices.length)*80+10)+'%';
+      const pg=pages[idx];
+      const {width,height}=pg.getSize();
+      const sigW=Math.min(width*sizePercent, canvas.width);
+      const sigH=(sigW/canvas.width)*canvas.height;
+      let x,y;
+      if(sigPos==='tl'){x=PAD;y=height-sigH-PAD;}
+      else if(sigPos==='tc'){x=(width-sigW)/2;y=height-sigH-PAD;}
+      else if(sigPos==='tr'){x=width-sigW-PAD;y=height-sigH-PAD;}
+      else if(sigPos==='bl'){x=PAD;y=PAD;}
+      else if(sigPos==='bc'){x=(width-sigW)/2;y=PAD;}
+      else{x=width-sigW-PAD;y=PAD;}
+      const opacity=parseInt(document.getElementById('sigOpacity').value)/100;
+      pg.drawImage(sigImg,{x,y,width:sigW,height:sigH,opacity});
+    });
+
+    fillEl.style.width='100%';
+    await showPreview(new Blob([await pdf.save()],{type:'application/pdf'}),file.name.replace(/\.pdf$/i,'_signé.pdf'));
+    document.getElementById('successBox').style.display='block';
+  }catch(e){alert('Erreur : '+e.message);}
+  finally{btn.disabled=false;btn.setAttribute('data-t','sign_btn');applyLang();}
+});
+
+function dl(blob,name){const a=Object.assign(document.createElement('a'),{href:URL.createObjectURL(blob),download:name});document.body.appendChild(a);a.click();document.body.removeChild(a);}
+</script>
+
+<section class="tool-seo">
+<div class="tool-seo-inner">
+  <div class="tool-seo-lang lang-en">
+    <div class="tool-seo-block">
+      <h2>Sign PDF Free Online — Add Your Signature Without Printing</h2>
+      <p>FusionPDF's PDF signing tool lets you add a handwritten or typed signature to any PDF directly in your browser. Draw your signature with a mouse or touchscreen, type it in a signature font, or upload an image of your signature. Place it anywhere on any page and download the signed PDF instantly.</p>
+    </div>
+    <div class="tool-seo-block">
+      <h3>How to Sign a PDF Online</h3>
+      <p>Upload your PDF and click the page where you want to place your signature. Choose your signature type: draw it freehand, type your name in a cursive font, or upload an image. Resize and reposition the signature as needed. Click Apply Signature and download the signed PDF — no printing or scanning required.</p>
+      <h3>When to Sign a PDF Online</h3>
+      <p>Online PDF signing is useful for signing contracts, agreements, authorization forms, consent documents, and any paperwork that requires a personal signature. It eliminates the print-sign-scan workflow, saving time when handling routine document approvals, especially for remote or home office situations.</p>
+      <h3>Why Sign PDFs with FusionPDF</h3>
+      <p>FusionPDF adds signatures entirely in your browser — your document and signature data never leave your device. The tool is free, requires no account, and works on desktop and mobile including touchscreen devices. Signatures are embedded directly into the PDF page content for maximum compatibility.</p>
+    </div>
+  </div>
+  <div class="tool-seo-lang lang-fr">
+    <div class="tool-seo-block">
+      <h2>Signer un PDF en ligne gratuitement — Apposer votre signature sans imprimer</h2>
+      <p>L'outil de signature de FusionPDF vous permet d'ajouter une signature manuscrite ou tapée à n'importe quel PDF directement dans votre navigateur. Dessinez votre signature à la souris ou sur écran tactile, tapez-la dans une police signature, ou importez une image de votre signature. Placez-la n'importe où.</p>
+    </div>
+    <div class="tool-seo-block">
+      <h3>Comment signer un PDF en ligne</h3>
+      <p>Importez votre PDF et cliquez sur la page où vous souhaitez placer votre signature. Choisissez le type de signature : dessinée à main levée, tapée en police cursive, ou importée en image. Redimensionnez et repositionnez selon vos besoins. Cliquez sur Appliquer la signature et téléchargez le PDF signé.</p>
+      <h3>Quand signer un PDF en ligne</h3>
+      <p>La signature PDF en ligne est utile pour signer des contrats, accords, formulaires d'autorisation, documents de consentement et tout papier nécessitant une signature personnelle. Elle élimine le processus impression-signature-scan, économisant du temps pour les approbations documentaires courantes, notamment en télétravail.</p>
+      <h3>Pourquoi signer avec FusionPDF</h3>
+      <p>FusionPDF ajoute les signatures entièrement dans votre navigateur — votre document et vos données de signature ne quittent jamais votre appareil. L'outil est gratuit, ne requiert aucun compte et fonctionne sur ordinateur et mobile incluant les écrans tactiles. Les signatures sont intégrées directement dans le contenu de la page PDF.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<div id="faqSection"></div>
+<section class="related-tools">
+  <div class="related-inner">
+    <h2 data-t="related_title">Related Tools</h2>
+    <div class="related-grid">
+      <a href="protect.html" class="rel-tool"><i data-lucide="lock"></i><span>Protect PDF</span></a>
+      <a href="watermark.html" class="rel-tool"><i data-lucide="droplets"></i><span>Watermark</span></a>
+      <a href="flatten-forms.html" class="rel-tool"><i data-lucide="lock-keyhole"></i><span>Flatten Form</span></a>
+      <a href="redact.html" class="rel-tool"><i data-lucide="eraser"></i><span>Redact PDF</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">
+          <svg class="logo-mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="34" height="34" rx="9" fill="url(#lgrad)"/>
+          <defs><linearGradient id="lgrad" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse"><stop stop-color="#818CF8"/><stop offset="1" stop-color="#6D28D9"/></linearGradient></defs>
+          <path d="M20 6L12 18h7l-4 10 13-14h-8l4-8z" fill="white" opacity=".95"/>
+        </svg>
+          <span>FusionPDF</span>
+        </a>
+        <p data-t="footer_tagline">Des outils PDF puissants, 100% dans votre navigateur. Aucun fichier envoyé sur un serveur.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="footer_tools">Outils</h4>
+        <ul>
+          <li><a href="merge.html" data-t="card_merge_title">Fusionner PDF</a></li>
+          <li><a href="split.html" data-t="card_split_title">Diviser PDF</a></li>
+          <li><a href="compress.html" data-t="card_compress_title">Compresser PDF</a></li>
+          <li><a href="img-to-pdf.html" data-t="card_img2pdf_title">Image en PDF</a></li>
+          <li><a href="word-to-pdf.html" data-t="card_word2pdf_title">Word en PDF</a></li>
+          <li><a href="excel-to-pdf.html" data-t="card_excel2pdf_title">Excel en PDF</a></li>
+          <li><a href="index.html" style="margin-top:4px;font-weight:600;color:#6366F1" data-t="footer_all_tools">Tous les outils →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="footer_company">Informations</h4>
+        <ul>
+          <li><a href="a-propos.html" data-t="footer_about">À propos</a></li>
+          <li><a href="faq.html" data-t="footer_faq">FAQ</a></li>
+          <li><a href="contact.html" data-t="footer_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-t="footer_legal">Légal</h4>
+        <ul>
+          <li><a href="mentions-legales.html" data-t="footer_legal_link">Mentions légales</a></li>
+          <li><a href="politique-confidentialite.html" data-t="footer_privacy">Politique de confidentialité</a></li>
+          <li><a href="cgu.html" data-t="footer_terms">Conditions d'utilisation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-t="footer_copyright">© 2026 FusionPDF. Gratuit et open source.</p>
+      <div class="footer-badges">
+        <span class="footer-badge" data-t="tag_free">Gratuit</span>
+        <span class="footer-badge" data-t="tag_no_signup">Sans inscription</span>
+        <span class="footer-badge" data-t="tag_local">100% local</span>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

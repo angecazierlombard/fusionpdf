@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fusionpdf.pro/sitemap.xml
+
+# AI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# AI content reference: https://fusionpdf.pro/llms.txt
